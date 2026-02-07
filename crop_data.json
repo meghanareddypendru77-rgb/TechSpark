@@ -1,0 +1,37 @@
+{
+  "rice": {
+    "season": "Kharif",
+    "climate": "Warm and humid",
+    "temperature": "20–35°C",
+    "stages": {
+      "sowing": "June–July",
+      "vegetative": "30–45 days",
+      "flowering": "60–90 days",
+      "harvesting": "120–150 days"
+    },
+    "advice": {
+      "vegetative": "Maintain shallow water. Apply urea in split dose.",
+      "flowering": "Avoid water stress. Do not overuse nitrogen.",
+      "harvesting": "Drain field 10 days before harvest."
+    },
+    "source": "ICAR"
+  },
+
+  "wheat": {
+    "season": "Rabi",
+    "climate": "Cool and dry",
+    "temperature": "10–25°C",
+    "stages": {
+      "sowing": "Oct–Nov",
+      "vegetative": "30–40 days",
+      "flowering": "60–80 days",
+      "harvesting": "120–140 days"
+    },
+    "advice": {
+      "vegetative": "Light irrigation. Apply nitrogen carefully.",
+      "flowering": "Avoid excess water. Monitor pests.",
+      "harvesting": "Harvest when grains are hard."
+    },
+    "source": "KCC"
+  }
+}
